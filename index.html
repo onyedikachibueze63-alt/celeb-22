@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Discover and book top talent for your events.">
+  <title>Sample 6 — Premier Talent Booking Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sample 6 home">Sample 6</a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="search-nav" href="#home"><span aria-hidden="true">⌕</span> Search</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-expanded="false">
+          Talent Categories <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-dropdown-menu" hidden>
+          <a href="#categories">DJs</a>
+          <a href="#categories">Bands</a>
+          <a href="#categories">Singers</a>
+          <a href="#categories">Comedians</a>
+          <a href="#categories">Magicians</a>
+          <a href="#categories">Speakers</a>
+          <a href="#categories">Children's Entertainers</a>
+          <a href="#categories">Circus Performers</a>
+        </div>
+      </div>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#footer">Booking Status</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="join-link" href="#footer">Join as Talent</a>
+      <button class="button button-green" data-open-quote>Get a Quote</button>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-menu" aria-label="Mobile navigation">
+      <a href="#home">Search</a>
+      <a href="#categories">Talent Categories</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#footer">Booking Status</a>
+      <a href="#footer">Join as Talent</a>
+      <button data-open-quote>Get a Quote →</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-image" id="hero-image" src="" alt="">
+      <div class="hero-shade"></div>
+
+      <div class="hero-content">
+        <h1>Book world-class talent<br>for your event</h1>
+        <p>Connect with top DJs, bands, comedians, and more. Get free quotes in minutes and book with confidence.</p>
+
+        <div class="hero-search-row">
+          <form class="hero-search" id="talent-search">
+            <span aria-hidden="true">⌕</span>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="What type of talent are you looking for?"
+              aria-label="Search talent"
+            >
+            <button type="submit" aria-label="Search">→</button>
+          </form>
+          <button class="button button-green hero-quote" data-open-quote>Get a Quote</button>
+        </div>
+
+        <div class="popular-categories" aria-label="Popular talent categories">
+          <a href="#categories" data-search="DJs">DJs</a>
+          <a href="#categories" data-search="Bands">Bands</a>
+          <a href="#categories" data-search="Singers">Singers</a>
+          <a href="#categories" data-search="Comedians">Comedians</a>
+          <a href="#categories" data-search="Magicians">Magicians</a>
+          <a href="#categories" data-search="Speakers">Speakers</a>
+        </div>
+      </div>
+
+      <div class="hero-dots" id="hero-dots" aria-label="Hero slides"></div>
+    </section>
+
+    <section class="how-section section" id="how-it-works">
+      <h2>How it works</h2>
+      <p class="section-subtitle">Three simple steps to book talent in minutes.</p>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <h3>Send a request</h3>
+          <p>Browse talent or tell us your vision and we’ll match you with the right fit for your event.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">02</span>
+          <h3>Receive free quotes</h3>
+          <p>Get a clear breakdown of pricing and details so you know exactly what to expect before you book.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <h3>Confirm and book</h3>
+          <p>Book your talent and we handle the contracts, invoicing and payment securely.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="categories-section section" id="categories">
+      <div class="section-heading">
+        <div>
+          <h2>Browse by category</h2>
+          <p class="section-subtitle">Find the perfect performer for any occasion.</p>
+        </div>
+        <a class="view-all" href="#categories">View all <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="category-grid" id="category-grid"></div>
+    </section>
+
+    <section class="featured-section section" id="featured">
+      <h2>Featured talent</h2>
+      <p class="section-subtitle">Hand-picked professionals ready to make your event unforgettable.</p>
+      <div class="talent-grid" id="talent-grid"></div>
+    </section>
+
+    <section class="testimonial-section" id="testimonials">
+      <div class="testimonial-content">
+        <h2>What our clients say</h2>
+        <blockquote id="testimonial-text"></blockquote>
+
+        <div class="testimonial-author">
+          <img id="testimonial-image" src="" alt="">
+          <div>
+            <strong id="testimonial-name"></strong>
+            <span id="testimonial-event"></span>
+          </div>
+        </div>
+
+        <div class="testimonial-dots" id="testimonial-dots" aria-label="Client testimonials"></div>
+      </div>
+    </section>
+
+    <section class="booking-cta">
+      <h2>Ready to book talent?</h2>
+      <p>Tell us about your event and get free, no-obligation quotes<br class="desktop-break"> from top performers in your area.</p>
+      <div class="cta-actions">
+        <button class="button button-green" data-open-quote>Get a Quote <span>→</span></button>
+        <a class="button button-dark-outline" href="#categories">Browse Talent</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="#home">Sample 6</a>
+        <p>Discover and book top talent for your events. Secure booking, transparent pricing, satisfaction guaranteed.</p>
+        <div class="social-links">
+          <a href="#footer" aria-label="Instagram">◎</a>
+          <a href="#footer" aria-label="X / Twitter">𝕏</a>
+          <a href="#footer" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>CATEGORIES</h3>
+        <a href="#categories">DJs</a>
+        <a href="#categories">Bands</a>
+        <a href="#categories">Singers</a>
+        <a href="#categories">Comedians</a>
+        <a href="#categories">Magicians</a>
+        <a href="#categories">Speakers</a>
+        <a href="#categories">Children's Entertainers</a>
+        <a href="#categories">Circus Performers</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>COMPANY</h3>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#footer">Blog</a>
+        <a href="#footer">Join as Talent</a>
+        <a href="#footer">Booking Status</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Sample 6. All rights reserved.</span>
+      <div>
+        <a href="#footer">Privacy Policy</a>
+        <a href="#footer">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="language-widget">
+    <button class="language-toggle" aria-expanded="false">🇺🇸 <b>EN</b>⌃</button>
+    <div class="language-menu" hidden>
+      <button data-language="EN">🇺🇸 English</button>
+      <button data-language="ES">🇪🇸 Español</button>
+      <button data-language="FR">🇫🇷 Français</button>
+    </div>
+  </div>
+
+  <div class="modal" id="quote-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-quote></div>
+    <section class="quote-dialog" role="dialog" aria-modal="true" aria-labelledby="quote-title">
+      <button class="modal-close" data-close-quote aria-label="Close">×</button>
+      <h2 id="quote-title">Get a Quote</h2>
+      <p>Tell us about your event and the talent you’re looking for.</p>
+
+      <form id="quote-form">
+        <label>
+          Talent category
+          <select name="category" required>
+            <option value="">Choose a category</option>
+            <option>DJs</option><option>Bands</option><option>Singers</option>
+            <option>Comedians</option><option>Magicians</option><option>Speakers</option>
+            <option>Children's Entertainers</option><option>Circus Performers</option>
+          </select>
+        </label>
+        <label>
+          Event location
+          <input name="location" required placeholder="City or ZIP code">
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" required placeholder="you@example.com">
+        </label>
+        <button class="button button-green" type="submit">Request free quotes</button>
+      </form>
+
+      <p class="form-success" id="form-success" role="status" hidden>
+        Thanks! Your request is ready. This demo does not send your details.
+      </p>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
